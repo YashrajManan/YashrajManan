@@ -1,10 +1,13 @@
 ### Yashraj Manan
 
-Biotech student building toward a PhD in Computational Biology / Bioinformatics / AI in Biology.
-I work across wet-lab-adjacent data (sequencing, phylogenetics, population genetics, protein structure) and
-the computational methods used to analyze it — usually built twice, in two independent tools, to check the
-result rather than trust one pipeline's output. ~50 repos below span sequencing pipelines, population-genetics
-theory, systems biology, protein language models, network medicine, and applied ML tooling.
+I work at the intersection of computational biology and wet-lab biology, roughly 60–70% computational
+and 30–40% bench — computation generates hypotheses, wet lab tests them, and I own both rather than
+leaning on one to sound more "AI." Building toward a PhD in computational biology / bioinformatics / AI in
+biology, I work across wet-lab-adjacent data (sequencing, phylogenetics, population genetics, protein
+structure) and the computational methods used to analyze it — usually built twice, in two independent
+tools, to check the result rather than trust one pipeline's output. ~50 repos below span sequencing
+pipelines, population-genetics theory, systems biology, protein language models, network medicine, and
+applied ML tooling.
 
 **MSc Dissertation — Computational and Experimental Approaches to Study HIV-1 Subtypes**
 M.Sc. Biotechnology, South Asian University, New Delhi (CGPA 8.76/10), in Prof. Ritu Gaur's virology lab.
@@ -49,3 +52,7 @@ way — I'd rather show the debugging than hide it.
 **Applied ML / tooling (separate from the comp-bio work above):** [compbio-rag-api](https://github.com/YashrajManan/compbio-rag-api) — PubMed RAG API · [Langchain-Live-Pubmed-QA](https://github.com/YashrajManan/Langchain-Live-Pubmed-QA) — live literature QA
 
 **Practice / exercises:** [Rosalind Bioinformatics Stronghold](https://github.com/YashrajManan/Rosalind-Bioinformatics-Stronghold) · [Rosalind Bioinformatics Armory](https://github.com/YashrajManan/Rosalind-Bioinformatics-Armory)
+
+---
+
+**Portfolio:** https://yashrajmanan.github.io/yashraj-manan-bio/ · **LinkedIn:** https://www.linkedin.com/in/yashraj-manan-072976189
